@@ -84,3 +84,76 @@ Can you read the documentation through [this link](https://file-validator.github
 <a href="https://github.com/file-validator/file-validator/graphs/contributors">
   <img width='250' src="https://contrib.rocks/image?repo=file-validator/file-validator" />
 </a>
+
+<a id="support-me"></a>
+
+## Support Me ❤️
+
+If this library helped you, you can support me voluntarily so I can keep maintaining it and building more free tools. Everything here stays free, no pressure. 🙏
+
+<details>
+ <summary><strong>Click to expand list</strong></summary>
+
+Each address supports its network's native coin and the tokens on that network.
+
+### Crypto
+
+**TON**
+
+```
+UQBF_lHUaChxVW1ALJOXAAxTezTh0wdnDpPPfYeHxghbaHir
+```
+
+**Ethereum & EVM-compatible networks**
+
+Ethereum, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Monad, Hyperliquid, Arc, Robinhood
+
+```
+0x07b52D276215E77962F3C994B1C5c5E829D88231
+```
+
+**Solana (SOL)**
+
+```
+DcKQymDJstLBWZjLNrdFibtmGgax4YkJM52pmM2Si42G
+```
+
+**Bitcoin (BTC)**
+
+```
+bc1plw30ju7p042yevgrdrjf27apskfpyczmf2g743u7e53wgurk4xhsjwczk3
+```
+
+**Litecoin (LTC)**
+
+```
+ltc1pq3gp6fsf7v4spph3dkz8jlml0cvw2g4l699qwzvsxkqmh4twm0lqc8yszu
+```
+
+**Bitcoin Cash (BCH)**
+
+```
+qp09n7y2564urmc6ucrf80hvr8gv668gwckp0xxuq7
+```
+
+**Dogecoin (DOGE)**
+
+```
+DBnhm3h44wDZCpMvBHULbwG87iMi2uf7gt
+```
+
+**Tron (TRX)**
+
+```
+TGn5EoNHrLDdG57VvxH99V9HX6iQesbQac
+```
+
+### Bank Card (Iran)
+
+**Reza Shakeri**
+
+```
+6219 8618 0808 5970
+```
+
+</details>
